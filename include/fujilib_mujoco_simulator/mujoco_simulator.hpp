@@ -20,6 +20,8 @@
 #include <GLFW/glfw3.h>
 #include <mujoco/mujoco.h>
 
+#include <thread>
+
 namespace fujilib_mujoco_simulator {
 
 class MujocoSimulatorNode : public rclcpp::Node {

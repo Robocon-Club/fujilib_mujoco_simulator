@@ -8,13 +8,17 @@ int main (int argc, char **argv) {
     rclcpp::executors::SingleThreadedExecutor executor;
     executor.add_node (node);
 
+    std::thread ros_thread ([&executor] () { executor.spin (); });
+
     while (rclcpp::ok () && !node->shouldClose ()) {
-        // 通常の rclcpp::spin_some() だと実行するたびに executor が生成されるため、
-        // 事前に定義しておいた SingleThreadedExecutor を利用する
-        executor.spin_some ();
         node->render ();
     }
 
     rclcpp::shutdown ();
+
+    if (ros_thread.joinable ()) {
+        ros_thread.join ();
+    }
+
     return 0;
 }
