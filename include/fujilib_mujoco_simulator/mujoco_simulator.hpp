@@ -17,6 +17,8 @@
 
 #include "rclcpp/rclcpp.hpp"
 
+#include <mujoco/mujoco.h>
+
 namespace fujilib_mujoco_simulator {
 
 class MujocoSimulatorNode : public rclcpp::Node {
