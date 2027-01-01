@@ -48,6 +48,3 @@ bool MujocoSimulatorNode::shouldClose () const {
 }
 
 }  // namespace fujilib_mujoco_simulator
-
-#include "rclcpp_components/register_node_macro.hpp"
-RCLCPP_COMPONENTS_REGISTER_NODE (fujilib_mujoco_simulator::MujocoSimulatorNode)

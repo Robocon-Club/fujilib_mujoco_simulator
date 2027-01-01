@@ -16,13 +16,8 @@ target_link_libraries(${PROJECT_NAME}
   glfw
 )
 
-rclcpp_components_register_nodes(${PROJECT_NAME}
-  "fujilib_mujoco_simulator::MujocoSimulatorNode"
-)
-
 ament_auto_add_executable(mujoco_simulator
   src/main.cpp
 )
-
 
 ament_auto_package(USE_SCOPED_HEADER_INSTALL_DIR)
