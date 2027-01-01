@@ -14,15 +14,11 @@
 
 #include "fujilib_mujoco_simulator/mujoco_simulator.hpp"
 
-namespace fujilib_mujoco_simulator
-{
+namespace fujilib_mujoco_simulator {
 
-MujocoSimulatorNode::MujocoSimulatorNode(const rclcpp::NodeOptions & node_options)
-: Node("mujoco_simulator", node_options)
-{
-}
+MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_options) : Node ("mujoco_simulator", node_options) {}
 
-}
+}  // namespace fujilib_mujoco_simulator
 
 #include "rclcpp_components/register_node_macro.hpp"
-RCLCPP_COMPONENTS_REGISTER_NODE(fujilib_mujoco_simulator::MujocoSimulatorNode)
+RCLCPP_COMPONENTS_REGISTER_NODE (fujilib_mujoco_simulator::MujocoSimulatorNode)

@@ -17,15 +17,13 @@
 
 #include "rclcpp/rclcpp.hpp"
 
-namespace fujilib_mujoco_simulator
-{
+namespace fujilib_mujoco_simulator {
 
-class MujocoSimulatorNode : public rclcpp::Node
-{
-public:
-  explicit MujocoSimulatorNode(const rclcpp::NodeOptions & node_options);
+class MujocoSimulatorNode : public rclcpp::Node {
+   public:
+    explicit MujocoSimulatorNode (const rclcpp::NodeOptions &node_options);
 };
 
-}
+}  // namespace fujilib_mujoco_simulator
 
 #endif
