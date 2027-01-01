@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#include "fujilib_mujoco_simulator/mujoco_simulator.hpp"
+#include "fujilib_mujoco_simulator/mujoco_simulator_node.hpp"
 
 namespace fujilib_mujoco_simulator {
 

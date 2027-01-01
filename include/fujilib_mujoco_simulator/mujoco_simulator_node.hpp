@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#ifndef FUJILIB_MUJOCO_SIMULATOR_MUJOCO_SIMULATOR_HPP_
-#define FUJILIB_MUJOCO_SIMULATOR_MUJOCO_SIMULATOR_HPP_
+#ifndef FUJILIB_MUJOCO_SIMULATOR_MUJOCO_SIMULATOR_NODE_HPP_
+#define FUJILIB_MUJOCO_SIMULATOR_MUJOCO_SIMULATOR_NODE_HPP_
 
 #include "rclcpp/rclcpp.hpp"
 

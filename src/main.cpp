@@ -1,4 +1,4 @@
-#include "fujilib_mujoco_simulator/mujoco_simulator.hpp"
+#include "fujilib_mujoco_simulator/mujoco_simulator_node.hpp"
 
 int main (int argc, char **argv) {
     rclcpp::init (argc, argv);

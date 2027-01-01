@@ -8,7 +8,7 @@ find_package(mujoco CONFIG REQUIRED)
 find_package(glfw3 REQUIRED)
 
 ament_auto_add_library(${PROJECT_NAME} SHARED
-  src/mujoco_simulator.cpp
+  src/mujoco_simulator_node.cpp
 )
 
 target_link_libraries(${PROJECT_NAME}
