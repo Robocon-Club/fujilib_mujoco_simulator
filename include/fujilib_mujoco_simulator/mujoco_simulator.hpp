@@ -31,7 +31,7 @@ class MujocoSimulatorNode : public rclcpp::Node {
     void render ();
 
     // ウィンドウの終了判定
-    bool should_close () const;
+    bool shouldClose () const;
 
    private:
     GLFWwindow *window_ = nullptr;

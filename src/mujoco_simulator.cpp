@@ -19,7 +19,7 @@ namespace fujilib_mujoco_simulator {
 MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_options) : Node ("mujoco_simulator", node_options) {
     RCLCPP_INFO (this->get_logger (), "mujoco_simulator node has been started.");
 
-    if (!glfwInit ()) {
+    if (!glfwInit ()) {  // GLFWの初期化
         throw std::runtime_error ("Failed to initialize GLFW");
     }
 
@@ -30,8 +30,8 @@ MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_option
 }
 
 MujocoSimulatorNode::~MujocoSimulatorNode () {
-    glfwDestroyWindow (window_);
-    glfwTerminate ();
+    glfwDestroyWindow (window_);  // 指定したウィンドウとコンテキストを破棄
+    glfwTerminate ();             // GLFW全体の終了
 }
 
 void MujocoSimulatorNode::render () {
@@ -39,8 +39,8 @@ void MujocoSimulatorNode::render () {
     glfwPollEvents ();          // マウスやキーボードなどのイベントを処理
 }
 
-bool MujocoSimulatorNode::should_close () const {
-    return glfwWindowShouldClose (window_);
+bool MujocoSimulatorNode::shouldClose () const {
+    return glfwWindowShouldClose (window_);  // 内部の終了フラグの状態を取得
 }
 
 }  // namespace fujilib_mujoco_simulator

@@ -5,7 +5,7 @@ int main (int argc, char **argv) {
 
     auto node = std::make_shared<fujilib_mujoco_simulator::MujocoSimulatorNode> (rclcpp::NodeOptions{});
 
-    while (rclcpp::ok () && !node->should_close ()) {
+    while (rclcpp::ok () && !node->shouldClose ()) {
         rclcpp::spin_some (node);
         node->render ();
     }
