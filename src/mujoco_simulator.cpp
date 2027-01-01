@@ -16,7 +16,9 @@
 
 namespace fujilib_mujoco_simulator {
 
-MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_options) : Node ("mujoco_simulator", node_options) {}
+MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_options) : Node ("mujoco_simulator", node_options) {
+    RCLCPP_INFO (this->get_logger (), "mujoco_simulator node has been started.");
+}
 
 }  // namespace fujilib_mujoco_simulator
 
