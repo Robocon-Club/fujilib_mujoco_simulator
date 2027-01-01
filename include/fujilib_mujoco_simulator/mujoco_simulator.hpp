@@ -17,6 +17,7 @@
 
 #include "rclcpp/rclcpp.hpp"
 
+#include <GLFW/glfw3.h>
 #include <mujoco/mujoco.h>
 
 namespace fujilib_mujoco_simulator {
@@ -24,6 +25,16 @@ namespace fujilib_mujoco_simulator {
 class MujocoSimulatorNode : public rclcpp::Node {
    public:
     explicit MujocoSimulatorNode (const rclcpp::NodeOptions &node_options);
+    ~MujocoSimulatorNode () override;
+
+    // 1フレームの描画
+    void render ();
+
+    // ウィンドウの終了判定
+    bool should_close () const;
+
+   private:
+    GLFWwindow *window_ = nullptr;
 };
 
 }  // namespace fujilib_mujoco_simulator
