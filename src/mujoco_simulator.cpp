@@ -25,6 +25,10 @@ MujocoSimulatorNode::MujocoSimulatorNode (const rclcpp::NodeOptions &node_option
 
     window_ = glfwCreateWindow (1280, 720, "MuJoCo Simulator", nullptr, nullptr);  // ウィンドウの生成
 
+    if (window_ == nullptr) {
+        throw std::runtime_error ("Failed to create window");
+    }
+
     glfwMakeContextCurrent (window_);  // 描画先のコンテキストを現在のスレッドに設定
     glfwSwapInterval (1);              // 垂直同期を有効にする
 }
